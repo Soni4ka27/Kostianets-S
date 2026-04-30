@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Костянець Софія — Портфоліо</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <button class="active" onclick="showPage('p1',this)">Про мене</button>
+  <button onclick="showPage('p2',this)">Резюме</button>
+  <button onclick="showPage('p3',this)">Аналітичний звіт</button>
+</nav>
+
+<!-- ══════════════════════════════════════
+     PAGE 1 — About
+══════════════════════════════════════ -->
+<div id="p1" class="page active">
+  <div class="hero">
+    <div class="monogram">КС</div>
+    <h1>Костянець <span>Софія</span><br>Олександрівна</h1>
+    <p class="subtitle">Студентка · ДТЕУ</p>
+
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="label">Університет</div>
+        <div class="value">Державний торговельно-економічний університет (ДТЕУ)</div>
+      </div>
+      <div class="info-card">
+        <div class="label">Факультет</div>
+        <div class="value">Факультет інформаційних технологій</div>
+      </div>
+      <div class="info-card">
+        <div class="label">Група</div>
+        <div class="value">1-6 МЗ</div>
+      </div>
+      <div class="info-card">
+        <div class="label">Дисципліна</div>
+        <div class="value">Інформаційні технології в забезпеченні економічної безпеки держави</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     PAGE 2 — Resume
+══════════════════════════════════════ -->
+<div id="p2" class="page">
+  <div class="resume-wrap">
+    <h2 class="section-title">Моє <span>Резюме</span></h2>
+    <div class="divider"></div>
+
+    <!-- Header -->
+    <div class="resume-header">
+      <div class="resume-monogram">КС</div>
+      <div>
+        <div class="resume-name">Костянець Софія Олександрівна</div>
+        <div class="resume-pos">Студентка · Факультет інформаційних технологій · Група 1-6 МЗ</div>
+      </div>
+    </div>
+
+    <!-- Education -->
+    <div class="resume-block">
+      <h3>🎓 Освіта</h3>
+      <p><strong>Державний торговельно-економічний університет (ДТЕУ)</strong><br>
+      Факультет інформаційних технологій, група 1-6 МЗ<br>
+      Спеціальність: Інформаційні технології<br>
+      Форма навчання: заочна</p>
+    </div>
+
+    <!-- Discipline -->
+    <div class="resume-block">
+      <h3>📚 Навчальна дисципліна</h3>
+      <p>Інформаційні технології в забезпеченні економічної безпеки держави — вивчення методів та інструментів аналізу економічних загроз, роботи з базами даних та аналітичних систем для оцінки стану економічної безпеки країни.</p>
+    </div>
+
+    <div class="two-col">
+      <!-- Skills -->
+      <div class="resume-block">
+        <h3>💡 Навички</h3>
+        <div>
+          <span class="skill-tag">MS Office</span>
+          <span class="skill-tag">Excel / Таблиці</span>
+          <span class="skill-tag">Аналіз даних</span>
+          <span class="skill-tag">Інформаційні системи</span>
+          <span class="skill-tag">Інтернет-ресурси</span>
+          <span class="skill-tag">Командна робота</span>
+        </div>
+      </div>
+
+      <!-- Languages -->
+      <div class="resume-block">
+        <h3>🌐 Мови</h3>
+        <ul>
+          <li>Українська — рідна</li>
+          <li>Англійська — базовий рівень</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Goals -->
+    <div class="resume-block">
+      <h3>🎯 Мета та інтереси</h3>
+      <p>Отримання глибоких знань у сфері інформаційних технологій та їх застосування для забезпечення економічної безпеки держави. Прагнення до розвитку аналітичних компетентностей та практичного опанування сучасних ІТ-інструментів.</p>
+    </div>
+
+    <!-- Personal qualities -->
+    <div class="resume-block">
+      <h3>✨ Особисті якості</h3>
+      <ul>
+        <li>Відповідальність та уважність до деталей</li>
+        <li>Здатність до самостійного навчання</li>
+        <li>Аналітичне мислення</li>
+        <li>Комунікабельність та вміння працювати в команді</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     PAGE 3 — Analytical Report
+══════════════════════════════════════ -->
+<div id="p3" class="page">
+  <div class="report-wrap">
+    <h2 class="section-title">Аналітичний <span>Звіт</span></h2>
+    <div class="divider"></div>
+
+    <!-- Country banner -->
+    <div class="country-banner">
+      <img src="canada-flag.svg" alt="Прапор Канади" class="canada-flag">
+      <div>
+        <div class="country-title">Канада</div>
+        <div class="country-sub">Аналіз показників економічної безпеки</div>
+      </div>
+    </div>
+
+    <!-- Assessment results -->
+    <div class="assessment-grid">
+      <div class="assess-card">
+        <div class="assess-icon">🌾</div>
+        <div>
+          <div class="assess-label">Виробництво зерна на одну особу</div>
+          <span class="assess-value optimal">Оптимальний</span>
+        </div>
+      </div>
+      <div class="assess-card">
+        <div class="assess-icon">💳</div>
+        <div>
+          <div class="assess-label">Сальдо поточного рахунку платіжного балансу</div>
+          <span class="assess-value satisf">Задовільний</span>
+        </div>
+      </div>
+      <div class="assess-card">
+        <div class="assess-icon">♻️</div>
+        <div>
+          <div class="assess-label">Частка відновлювальних джерел у постачанні енергії</div>
+          <span class="assess-value satisf">Задовільний</span>
+        </div>
+      </div>
+      <div class="assess-card">
+        <div class="assess-icon">👶</div>
+        <div>
+          <div class="assess-label">Коефіцієнт дитячої смертності</div>
+          <span class="assess-value satisf">Задовільний</span>
+        </div>
+      </div>
+      <div class="assess-card">
+        <div class="assess-icon">❤️</div>
+        <div>
+          <div class="assess-label">Тривалість життя</div>
+          <span class="assess-value optimal">Оптимальний</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Threats -->
+    <div class="resume-block">
+      <h3>⚠️ 5 Основних загроз економічній безпеці Канади</h3>
+      <ul class="threat-list">
+        <li>
+          <div class="item-num">01</div>
+          <div class="item-content">
+            <h4>Залежність від сировинного експорту</h4>
+            <p>Економіка Канади значною мірою залежить від експорту нафти, газу та сільськогосподарської продукції, що робить її вразливою до коливань світових цін на сировину та торговельних конфліктів.</p>
+          </div>
+        </li>
+        <li>
+          <div class="item-num">02</div>
+          <div class="item-content">
+            <h4>Незадовільне сальдо поточного рахунку</h4>
+            <p>Від'ємне або нестабільне сальдо платіжного балансу свідчить про структурний дисбаланс у зовнішній торгівлі та потенційну залежність від іноземного капіталу.</p>
+          </div>
+        </li>
+        <li>
+          <div class="item-num">03</div>
+          <div class="item-content">
+            <h4>Недостатній розвиток відновлювальної енергетики</h4>
+            <p>Задовільний (не оптимальний) рівень частки відновлювальних джерел енергії вказує на подальшу залежність від викопного палива та ризики у контексті глобального енергетичного переходу.</p>
+          </div>
+        </li>
+        <li>
+          <div class="item-num">04</div>
+          <div class="item-content">
+            <h4>Регіональна нерівність та соціальна поляризація</h4>
+            <p>Значні відмінності у рівні добробуту між провінціями та між корінним і неіндигенним населенням становлять загрозу соціальній згуртованості та довгостроковій стабільності.</p>
+          </div>
+        </li>
+        <li>
+          <div class="item-num">05</div>
+          <div class="item-content">
+            <h4>Кліматичні ризики для агросектору</h4>
+            <p>Незважаючи на оптимальний рівень виробництва зерна, кліматичні зміни (посухи, повені, лісові пожежі) становлять зростаючу загрозу для сільськогосподарської безпеки Канади.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Recommendations -->
+    <div class="resume-block">
+      <h3>✅ 5 Рекомендацій для підвищення економічної безпеки Канади</h3>
+      <ul class="rec-list">
+        <li>
+          <div class="item-num">01</div>
+          <div class="item-content">
+            <h4>Диверсифікація економіки</h4>
+            <p>Стимулювати розвиток сектору послуг, технологій та переробної промисловості з метою зниження залежності від сировинного експорту та підвищення стійкості до зовнішніх шоків.</p>
+          </div>
+        </li>
+        <li>
+          <div class="item-num">02</div>
+          <div class="item-content">
+            <h4>Покращення торговельного балансу</h4>
+            <p>Розробити стратегію стимулювання експорту товарів з доданою вартістю та скорочення імпортозалежності у стратегічно важливих секторах для оздоровлення платіжного балансу.</p>
+          </div>
+        </li>
+        <li>
+          <div class="item-num">03</div>
+          <div class="item-content">
+            <h4>Прискорення енергетичного переходу</h4>
+            <p>Збільшити інвестиції у відновлювальні джерела енергії (гідро, вітрова, сонячна), встановити амбітніші цілі щодо частки ВДЕ та поступово скорочувати субсидії викопному паливу.</p>
+          </div>
+        </li>
+        <li>
+          <div class="item-num">04</div>
+          <div class="item-content">
+            <h4>Зміцнення соціальної рівності</h4>
+            <p>Розробити цільові програми підтримки регіонів із нижчим рівнем розвитку та корінного населення, забезпечуючи рівний доступ до освіти, охорони здоров'я та економічних можливостей.</p>
+          </div>
+        </li>
+        <li>
+          <div class="item-num">05</div>
+          <div class="item-content">
+            <h4>Адаптація агросектору до кліматичних змін</h4>
+            <p>Впровадити програми страхування врожаїв, сталого землекористування та кліматично стійких агротехнологій для захисту продовольчої безпеки на тлі зростання кліматичних ризиків.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<script>
+  function showPage(id, btn) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    btn.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+</script>
+</body>
+</html>
